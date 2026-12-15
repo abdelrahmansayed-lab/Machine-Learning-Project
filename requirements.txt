@@ -1,1 +1,16 @@
-
+# Libraries imported by the notebooks, linear_fromscratch.py and app.py.
+# Tip: after installing, run `pip freeze | findstr "scikit-learn numpy pandas"` (Windows)
+# or `pip freeze | grep -E "scikit-learn|numpy|pandas"` (Linux/Mac) and pin those versions
+# here, so the saved models load on every machine.
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+seaborn
+joblib
+nltk
+pillow
+streamlit
+jupyter
